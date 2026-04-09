@@ -58,7 +58,7 @@ class Main_Window(QMainWindow):
             return file_path
 
     def create_shortcut(self):
-        if self.app_path and self.icon_path:
+        if self.app_path and self.icon_path and self.name_line_edit.text().strip():
             if self.console_check.isChecked():
                 content=f"[Desktop Entry]\nType=Application\nName={self.name_line_edit.text()}\nExec={self.app_path}\nIcon={self.icon_path}\nTerminal=true"
             else:
